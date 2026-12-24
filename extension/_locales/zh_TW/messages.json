@@ -1,0 +1,635 @@
+{
+  "uiLanguage": {
+    "message": "zh-TW"
+  },
+  "extensionName": {
+    "message": "StackWink - 網站技術偵測"
+  },
+  "extensionDescription": {
+    "message": "依類別顯示網站使用的技術，支援自動計數、查看版本及匯出 CSV 檔案。"
+  },
+  "toolbarTitle": {
+    "message": "StackWink · 查看網站技術"
+  },
+  "toggleSite": {
+    "message": "偵測此網站使用的技術"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "exportCsv": {
+    "message": "匯出為 CSV 檔案"
+  },
+  "results": {
+    "message": "網站使用的技術"
+  },
+  "connecting": {
+    "message": "正在連線…"
+  },
+  "disabledMessage": {
+    "message": "已停用此網站的偵測功能。使用上方的開關即可啟用。"
+  },
+  "openSite": {
+    "message": "在新分頁開啟 $host$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "confidence": {
+    "message": "可信度 $value$%",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanError": {
+    "message": "暫時無法分析"
+  },
+  "scanning": {
+    "message": "正在分析網頁"
+  },
+  "scanProgress": {
+    "message": "結果會隨分析進度更新。"
+  },
+  "emptyResults": {
+    "message": "尚未偵測到網站使用的技術"
+  },
+  "disableSite": {
+    "message": "停用此網站的技術偵測"
+  },
+  "enableSite": {
+    "message": "啟用此網站的技術偵測"
+  },
+  "siteEnabled": {
+    "message": "已在此網站啟用"
+  },
+  "siteDisabled": {
+    "message": "已在此網站停用"
+  },
+  "noResponse": {
+    "message": "未收到偵測結果。"
+  },
+  "scanDone": {
+    "message": "分析完成"
+  },
+  "saveSiteError": {
+    "message": "無法儲存網站設定，請再試一次。"
+  },
+  "openSettingsError": {
+    "message": "無法開啟設定，請再試一次。"
+  },
+  "exportError": {
+    "message": "無法匯出 CSV，請再試一次。"
+  },
+  "actionFailed": {
+    "message": "操作失敗，請再試一次。"
+  },
+  "siteChanged": {
+    "message": "目前的網站已切換，請再試一次。"
+  },
+  "invalidSetting": {
+    "message": "設定無效。"
+  },
+  "unsupportedPage": {
+    "message": "請開啟一般網頁後再試一次。"
+  },
+  "readError": {
+    "message": "無法讀取此頁，請重新載入後再試一次。"
+  },
+  "settingsTitle": {
+    "message": "StackWink 設定"
+  },
+  "badgeLabel": {
+    "message": "顯示技術數量"
+  },
+  "badgeHelp": {
+    "message": "在工具列圖示上顯示偵測到的技術數量。"
+  },
+  "cachedLabel": {
+    "message": "同時顯示本站其他頁面的技術"
+  },
+  "cachedHelp": {
+    "message": "關閉後，只顯示目前頁面偵測到的技術。"
+  },
+  "disabledSites": {
+    "message": "已停用的網站"
+  },
+  "clearCache": {
+    "message": "清除偵測快取"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "confirmClear": {
+    "message": "確認清除"
+  },
+  "restore": {
+    "message": "啟用"
+  },
+  "restoreSite": {
+    "message": "重新啟用 $host$ 的偵測功能",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteRestored": {
+    "message": "已重新啟用網站偵測"
+  },
+  "saved": {
+    "message": "已儲存設定"
+  },
+  "cleared": {
+    "message": "已清除偵測快取"
+  },
+  "loadSettingsError": {
+    "message": "無法讀取設定，請重新開啟。"
+  },
+  "csvSite": {
+    "message": "網站"
+  },
+  "csvCategory": {
+    "message": "分類"
+  },
+  "csvTech": {
+    "message": "技術"
+  },
+  "csvVersion": {
+    "message": "版本"
+  },
+  "csvConfidence": {
+    "message": "可信度"
+  },
+  "csvUrl": {
+    "message": "技術官網"
+  },
+  "csvEvidence": {
+    "message": "偵測依據"
+  },
+  "csvDate": {
+    "message": "偵測日期"
+  },
+  "category12": {
+    "message": "前端框架"
+  },
+  "category112": {
+    "message": "全端框架"
+  },
+  "category113": {
+    "message": "路由與導覽"
+  },
+  "category114": {
+    "message": "狀態管理"
+  },
+  "category115": {
+    "message": "資料請求與同步"
+  },
+  "category66": {
+    "message": "UI 元件庫"
+  },
+  "category116": {
+    "message": "CSS 框架"
+  },
+  "category117": {
+    "message": "樣式工具"
+  },
+  "category17": {
+    "message": "字型服務"
+  },
+  "category118": {
+    "message": "圖示庫"
+  },
+  "category119": {
+    "message": "建置工具"
+  },
+  "category120": {
+    "message": "編譯工具"
+  },
+  "category121": {
+    "message": "範本引擎"
+  },
+  "category122": {
+    "message": "模組載入與微前端"
+  },
+  "category59": {
+    "message": "JavaScript 函式庫"
+  },
+  "category123": {
+    "message": "動畫與捲動"
+  },
+  "category25": {
+    "message": "資料視覺化"
+  },
+  "category124": {
+    "message": "圖形與 3D 算繪"
+  },
+  "category125": {
+    "message": "遊戲引擎"
+  },
+  "category26": {
+    "message": "行動裝置框架"
+  },
+  "category126": {
+    "message": "輪播與圖片瀏覽"
+  },
+  "category24": {
+    "message": "富文字編輯器"
+  },
+  "category127": {
+    "message": "表格與資料格線"
+  },
+  "category128": {
+    "message": "日期與時間"
+  },
+  "category18": {
+    "message": "Web 應用程式框架"
+  },
+  "category27": {
+    "message": "程式語言"
+  },
+  "category129": {
+    "message": "執行環境"
+  },
+  "category130": {
+    "message": "API 與資料服務"
+  },
+  "category131": {
+    "message": "後端即服務"
+  },
+  "category132": {
+    "message": "即時通訊"
+  },
+  "category47": {
+    "message": "開發工具"
+  },
+  "category133": {
+    "message": "程式碼託管與版本控制"
+  },
+  "category44": {
+    "message": "持續整合"
+  },
+  "category134": {
+    "message": "測試與程式碼品質"
+  },
+  "category135": {
+    "message": "開發與除錯環境"
+  },
+  "category20": {
+    "message": "內容編輯器"
+  },
+  "category136": {
+    "message": "文件與程式碼呈現"
+  },
+  "category137": {
+    "message": "低程式碼應用開發"
+  },
+  "category138": {
+    "message": "檔案處理與上傳"
+  },
+  "category139": {
+    "message": "資料格式與查詢語言"
+  },
+  "category140": {
+    "message": "無伺服器運算"
+  },
+  "category1": {
+    "message": "內容管理系統（CMS）"
+  },
+  "category11": {
+    "message": "部落格"
+  },
+  "category51": {
+    "message": "網頁建置工具"
+  },
+  "category159": {
+    "message": "AI 網站建置"
+  },
+  "category57": {
+    "message": "靜態網站產生器"
+  },
+  "category4": {
+    "message": "文件工具"
+  },
+  "category8": {
+    "message": "維基"
+  },
+  "category2": {
+    "message": "論壇與社群"
+  },
+  "category15": {
+    "message": "留言系統"
+  },
+  "category7": {
+    "message": "圖庫與相簿"
+  },
+  "category21": {
+    "message": "學習管理系統（LMS）"
+  },
+  "category49": {
+    "message": "資訊訂閱"
+  },
+  "category50": {
+    "message": "文件管理系統（DMS）"
+  },
+  "category80": {
+    "message": "WordPress 佈景主題"
+  },
+  "category81": {
+    "message": "Shopify 佈景主題"
+  },
+  "category87": {
+    "message": "WordPress 外掛"
+  },
+  "category100": {
+    "message": "Shopify 應用程式"
+  },
+  "category95": {
+    "message": "數位資產管理"
+  },
+  "category96": {
+    "message": "內容策展"
+  },
+  "category5": {
+    "message": "網頁小工具"
+  },
+  "category141": {
+    "message": "內容出版"
+  },
+  "category22": {
+    "message": "Web 伺服器"
+  },
+  "category64": {
+    "message": "反向代理"
+  },
+  "category65": {
+    "message": "負載平衡"
+  },
+  "category31": {
+    "message": "內容傳遞網路（CDN）"
+  },
+  "category23": {
+    "message": "快取"
+  },
+  "category33": {
+    "message": "伺服器擴充功能"
+  },
+  "category34": {
+    "message": "資料庫"
+  },
+  "category3": {
+    "message": "資料庫管理工具"
+  },
+  "category28": {
+    "message": "作業系統"
+  },
+  "category9": {
+    "message": "主機控制台"
+  },
+  "category62": {
+    "message": "應用程式託管平台"
+  },
+  "category63": {
+    "message": "雲端基礎架構"
+  },
+  "category88": {
+    "message": "網站代管"
+  },
+  "category60": {
+    "message": "容器"
+  },
+  "category48": {
+    "message": "網路儲存"
+  },
+  "category37": {
+    "message": "網路監控"
+  },
+  "category45": {
+    "message": "系統與資產管理"
+  },
+  "category46": {
+    "message": "遠端存取"
+  },
+  "category109": {
+    "message": "網域停放"
+  },
+  "category142": {
+    "message": "網路通訊協定"
+  },
+  "category143": {
+    "message": "物件儲存"
+  },
+  "category144": {
+    "message": "雲端服務平台"
+  },
+  "category10": {
+    "message": "流量分析"
+  },
+  "category78": {
+    "message": "效能監控"
+  },
+  "category92": {
+    "message": "效能最佳化"
+  },
+  "category145": {
+    "message": "錯誤監控"
+  },
+  "category146": {
+    "message": "可用性與狀態監控"
+  },
+  "category13": {
+    "message": "問題追蹤"
+  },
+  "category42": {
+    "message": "代碼管理工具"
+  },
+  "category54": {
+    "message": "搜尋引擎最佳化（SEO）"
+  },
+  "category74": {
+    "message": "A/B 測試"
+  },
+  "category85": {
+    "message": "功能管理"
+  },
+  "category97": {
+    "message": "客戶資料平台"
+  },
+  "category86": {
+    "message": "使用者分群"
+  },
+  "category16": {
+    "message": "網站安全"
+  },
+  "category69": {
+    "message": "身分驗證"
+  },
+  "category67": {
+    "message": "Cookie 法規遵循"
+  },
+  "category70": {
+    "message": "憑證服務"
+  },
+  "category83": {
+    "message": "瀏覽器指紋辨識"
+  },
+  "category56": {
+    "message": "瀏覽器挖礦"
+  },
+  "category147": {
+    "message": "詐欺防範與風險控管"
+  },
+  "category14": {
+    "message": "影片播放器"
+  },
+  "category38": {
+    "message": "媒體伺服器"
+  },
+  "category103": {
+    "message": "直播"
+  },
+  "category35": {
+    "message": "地圖"
+  },
+  "category79": {
+    "message": "地理定位"
+  },
+  "category29": {
+    "message": "站內搜尋"
+  },
+  "category58": {
+    "message": "使用者引導"
+  },
+  "category68": {
+    "message": "無障礙輔助"
+  },
+  "category89": {
+    "message": "翻譯"
+  },
+  "category110": {
+    "message": "表單建置工具"
+  },
+  "category105": {
+    "message": "擴增實境"
+  },
+  "category148": {
+    "message": "社群中繼資料"
+  },
+  "category149": {
+    "message": "漸進式網頁應用程式"
+  },
+  "category150": {
+    "message": "音訊服務"
+  },
+  "category151": {
+    "message": "多媒體處理"
+  },
+  "category19": {
+    "message": "其他網站服務"
+  },
+  "category32": {
+    "message": "行銷自動化"
+  },
+  "category36": {
+    "message": "廣告"
+  },
+  "category71": {
+    "message": "聯盟行銷"
+  },
+  "category75": {
+    "message": "電子郵件服務"
+  },
+  "category76": {
+    "message": "個人化推薦"
+  },
+  "category77": {
+    "message": "再行銷"
+  },
+  "category84": {
+    "message": "忠誠度與獎勵"
+  },
+  "category94": {
+    "message": "推薦行銷"
+  },
+  "category98": {
+    "message": "購物車挽回"
+  },
+  "category152": {
+    "message": "推播通知"
+  },
+  "category153": {
+    "message": "使用者意見回饋"
+  },
+  "category52": {
+    "message": "線上聊天"
+  },
+  "category53": {
+    "message": "客戶關係管理（CRM）"
+  },
+  "category30": {
+    "message": "網頁郵件"
+  },
+  "category55": {
+    "message": "財務管理"
+  },
+  "category72": {
+    "message": "預約安排"
+  },
+  "category73": {
+    "message": "問卷調查"
+  },
+  "category90": {
+    "message": "使用者評價"
+  },
+  "category101": {
+    "message": "招募管理"
+  },
+  "category154": {
+    "message": "客服與工單"
+  },
+  "category155": {
+    "message": "專案與團隊協作"
+  },
+  "category156": {
+    "message": "線上辦公"
+  },
+  "category6": {
+    "message": "電商平台"
+  },
+  "category41": {
+    "message": "付款處理"
+  },
+  "category91": {
+    "message": "先買後付"
+  },
+  "category106": {
+    "message": "跨境電商"
+  },
+  "category108": {
+    "message": "電商前端"
+  },
+  "category111": {
+    "message": "募款與捐贈"
+  },
+  "category93": {
+    "message": "訂購與配送"
+  },
+  "category99": {
+    "message": "物流運輸"
+  },
+  "category102": {
+    "message": "退換貨"
+  },
+  "category104": {
+    "message": "票務預訂"
+  },
+  "category107": {
+    "message": "訂單履行"
+  },
+  "category158": {
+    "message": "商品通路管理"
+  }
+}

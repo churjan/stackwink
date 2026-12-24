@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>StackWink</title>
+  <meta name="description" content="StackWink 支持的网站技术分类目录。">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./">
+        <img src="assets/mark.svg" alt="StackWink">
+        <span>StackWink</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="nav-link" href="privacy.html" data-i18n="privacyLink">隐私政策</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-lang="zh_CN" aria-pressed="true">简中</button>
+          <button class="lang-btn" type="button" data-lang="zh_TW" aria-pressed="false">繁中</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="controls">
+    <div class="wrap">
+      <div class="controls-row">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+          <input id="search" class="search-input" type="search" autocomplete="off" spellcheck="false"
+                 placeholder="搜索技术或分类…">
+          <span class="kbd-hint">/</span>
+        </div>
+        <span class="toggle-group">
+          <label class="toggle-label">
+            <input id="only-custom" type="checkbox">
+            <span data-i18n="onlyCustom">仅看自研细分</span>
+          </label>
+          <span class="help-wrap">
+            <button type="button" class="help-btn" id="custom-help" aria-expanded="false" aria-controls="custom-tip" aria-label="自研细分说明">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5"/>
+                <path d="M9.4 9.3a2.6 2.6 0 0 1 5.1.8c0 1.7-2.5 2.1-2.5 3.7"/>
+                <circle cx="12" cy="17.2" r="0.7" fill="currentColor" stroke="none"/>
+              </svg>
+            </button>
+            <span class="help-tip" id="custom-tip" role="tooltip" data-i18n="customHelp"></span>
+          </span>
+        </span>
+        <span class="result-summary" id="summary"></span>
+      </div>
+      <div class="group-tabs" id="group-tabs" role="tablist"></div>
+    </div>
+  </section>
+
+  <main class="wrap" id="content">
+    <div class="empty-state" id="loading">
+      <p data-i18n="loading">加载中…</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span id="footer-meta"></span>
+      <a href="privacy.html" data-i18n="privacyLink">隐私政策</a>
+    </div>
+  </footer>
+</body>
+</html>

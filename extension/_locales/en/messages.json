@@ -1,0 +1,635 @@
+{
+  "uiLanguage": {
+    "message": "en"
+  },
+  "extensionName": {
+    "message": "StackWink - Website Technology Detector"
+  },
+  "extensionDescription": {
+    "message": "See which technologies a website uses, grouped by category. View versions, show the count on the toolbar, and export to CSV."
+  },
+  "toolbarTitle": {
+    "message": "StackWink · View technology stack"
+  },
+  "toggleSite": {
+    "message": "Detect technologies on this site"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "exportCsv": {
+    "message": "Export to CSV"
+  },
+  "results": {
+    "message": "Website technologies"
+  },
+  "connecting": {
+    "message": "Connecting…"
+  },
+  "disabledMessage": {
+    "message": "Detection is off for this site. Use the switch above to turn it on."
+  },
+  "openSite": {
+    "message": "Open $host$ in a new tab",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "confidence": {
+    "message": "$value$% confidence",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanError": {
+    "message": "Unable to analyze this page"
+  },
+  "scanning": {
+    "message": "Analyzing page"
+  },
+  "scanProgress": {
+    "message": "Results will appear as they become available."
+  },
+  "emptyResults": {
+    "message": "No technologies detected"
+  },
+  "disableSite": {
+    "message": "Turn off detection on this site"
+  },
+  "enableSite": {
+    "message": "Turn on detection on this site"
+  },
+  "siteEnabled": {
+    "message": "On for this site"
+  },
+  "siteDisabled": {
+    "message": "Off for this site"
+  },
+  "noResponse": {
+    "message": "No results received."
+  },
+  "scanDone": {
+    "message": "Analysis complete"
+  },
+  "saveSiteError": {
+    "message": "Could not save site settings. Try again."
+  },
+  "openSettingsError": {
+    "message": "Could not open settings. Try again."
+  },
+  "exportError": {
+    "message": "Could not export CSV. Try again."
+  },
+  "actionFailed": {
+    "message": "Something went wrong. Try again."
+  },
+  "siteChanged": {
+    "message": "The active site changed. Try again."
+  },
+  "invalidSetting": {
+    "message": "Invalid setting."
+  },
+  "unsupportedPage": {
+    "message": "Open a regular web page and try again."
+  },
+  "readError": {
+    "message": "Could not read this page. Reload it and try again."
+  },
+  "settingsTitle": {
+    "message": "StackWink Settings"
+  },
+  "badgeLabel": {
+    "message": "Show technology count"
+  },
+  "badgeHelp": {
+    "message": "Show the count on the toolbar icon."
+  },
+  "cachedLabel": {
+    "message": "Include results from other pages on this site"
+  },
+  "cachedHelp": {
+    "message": "Turn off to see only the current page’s results."
+  },
+  "disabledSites": {
+    "message": "Disabled sites"
+  },
+  "clearCache": {
+    "message": "Clear detection cache"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "confirmClear": {
+    "message": "Clear cache"
+  },
+  "restore": {
+    "message": "Enable"
+  },
+  "restoreSite": {
+    "message": "Enable detection on $host$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteRestored": {
+    "message": "Detection enabled"
+  },
+  "saved": {
+    "message": "Settings saved"
+  },
+  "cleared": {
+    "message": "Detection cache cleared"
+  },
+  "loadSettingsError": {
+    "message": "Reopen settings to try again."
+  },
+  "csvSite": {
+    "message": "Website"
+  },
+  "csvCategory": {
+    "message": "Category"
+  },
+  "csvTech": {
+    "message": "Technology"
+  },
+  "csvVersion": {
+    "message": "Version"
+  },
+  "csvConfidence": {
+    "message": "Confidence"
+  },
+  "csvUrl": {
+    "message": "Official website"
+  },
+  "csvEvidence": {
+    "message": "Evidence"
+  },
+  "csvDate": {
+    "message": "Detection date"
+  },
+  "category12": {
+    "message": "Frontend frameworks"
+  },
+  "category112": {
+    "message": "Full-stack frameworks"
+  },
+  "category113": {
+    "message": "Routing and navigation"
+  },
+  "category114": {
+    "message": "State management"
+  },
+  "category115": {
+    "message": "Data fetching and sync"
+  },
+  "category66": {
+    "message": "UI component libraries"
+  },
+  "category116": {
+    "message": "CSS frameworks"
+  },
+  "category117": {
+    "message": "Styling tools"
+  },
+  "category17": {
+    "message": "Font services"
+  },
+  "category118": {
+    "message": "Icon libraries"
+  },
+  "category119": {
+    "message": "Build tools"
+  },
+  "category120": {
+    "message": "Compilers"
+  },
+  "category121": {
+    "message": "Template engines"
+  },
+  "category122": {
+    "message": "Module loaders and microfrontends"
+  },
+  "category59": {
+    "message": "JavaScript libraries"
+  },
+  "category123": {
+    "message": "Animation and scrolling"
+  },
+  "category25": {
+    "message": "Data visualization"
+  },
+  "category124": {
+    "message": "Graphics and 3D rendering"
+  },
+  "category125": {
+    "message": "Game engines"
+  },
+  "category26": {
+    "message": "Mobile frameworks"
+  },
+  "category126": {
+    "message": "Carousels and image viewers"
+  },
+  "category24": {
+    "message": "Rich text editors"
+  },
+  "category127": {
+    "message": "Tables and data grids"
+  },
+  "category128": {
+    "message": "Date and time"
+  },
+  "category18": {
+    "message": "Web frameworks"
+  },
+  "category27": {
+    "message": "Programming languages"
+  },
+  "category129": {
+    "message": "Runtimes"
+  },
+  "category130": {
+    "message": "APIs and data services"
+  },
+  "category131": {
+    "message": "Backend as a service"
+  },
+  "category132": {
+    "message": "Real-time communication"
+  },
+  "category47": {
+    "message": "Developer tools"
+  },
+  "category133": {
+    "message": "Code hosting and version control"
+  },
+  "category44": {
+    "message": "Continuous integration"
+  },
+  "category134": {
+    "message": "Testing and code quality"
+  },
+  "category135": {
+    "message": "Development and debugging"
+  },
+  "category20": {
+    "message": "Content editors"
+  },
+  "category136": {
+    "message": "Document and code rendering"
+  },
+  "category137": {
+    "message": "Low-code development"
+  },
+  "category138": {
+    "message": "File processing and uploads"
+  },
+  "category139": {
+    "message": "Data formats and query languages"
+  },
+  "category140": {
+    "message": "Serverless computing"
+  },
+  "category1": {
+    "message": "Content management systems (CMS)"
+  },
+  "category11": {
+    "message": "Blogs"
+  },
+  "category51": {
+    "message": "Website builders"
+  },
+  "category159": {
+    "message": "AI site generation"
+  },
+  "category57": {
+    "message": "Static site generators"
+  },
+  "category4": {
+    "message": "Documentation tools"
+  },
+  "category8": {
+    "message": "Wikis"
+  },
+  "category2": {
+    "message": "Forums and communities"
+  },
+  "category15": {
+    "message": "Comment systems"
+  },
+  "category7": {
+    "message": "Image galleries"
+  },
+  "category21": {
+    "message": "Learning management systems (LMS)"
+  },
+  "category49": {
+    "message": "Web feeds"
+  },
+  "category50": {
+    "message": "Document management systems (DMS)"
+  },
+  "category80": {
+    "message": "WordPress themes"
+  },
+  "category81": {
+    "message": "Shopify themes"
+  },
+  "category87": {
+    "message": "WordPress plugins"
+  },
+  "category100": {
+    "message": "Shopify apps"
+  },
+  "category95": {
+    "message": "Digital asset management"
+  },
+  "category96": {
+    "message": "Content curation"
+  },
+  "category5": {
+    "message": "Widgets"
+  },
+  "category141": {
+    "message": "Publishing"
+  },
+  "category22": {
+    "message": "Web servers"
+  },
+  "category64": {
+    "message": "Reverse proxies"
+  },
+  "category65": {
+    "message": "Load balancers"
+  },
+  "category31": {
+    "message": "Content delivery networks (CDN)"
+  },
+  "category23": {
+    "message": "Caching"
+  },
+  "category33": {
+    "message": "Server extensions"
+  },
+  "category34": {
+    "message": "Databases"
+  },
+  "category3": {
+    "message": "Database management"
+  },
+  "category28": {
+    "message": "Operating systems"
+  },
+  "category9": {
+    "message": "Hosting control panels"
+  },
+  "category62": {
+    "message": "Application hosting"
+  },
+  "category63": {
+    "message": "Cloud infrastructure"
+  },
+  "category88": {
+    "message": "Web hosting"
+  },
+  "category60": {
+    "message": "Containers"
+  },
+  "category48": {
+    "message": "Network storage"
+  },
+  "category37": {
+    "message": "Network monitoring"
+  },
+  "category45": {
+    "message": "Systems and asset management"
+  },
+  "category46": {
+    "message": "Remote access"
+  },
+  "category109": {
+    "message": "Domain parking"
+  },
+  "category142": {
+    "message": "Network protocols"
+  },
+  "category143": {
+    "message": "Object storage"
+  },
+  "category144": {
+    "message": "Cloud platforms"
+  },
+  "category10": {
+    "message": "Analytics"
+  },
+  "category78": {
+    "message": "Performance monitoring"
+  },
+  "category92": {
+    "message": "Performance optimization"
+  },
+  "category145": {
+    "message": "Error tracking"
+  },
+  "category146": {
+    "message": "Uptime and status monitoring"
+  },
+  "category13": {
+    "message": "Issue tracking"
+  },
+  "category42": {
+    "message": "Tag managers"
+  },
+  "category54": {
+    "message": "Search engine optimization (SEO)"
+  },
+  "category74": {
+    "message": "A/B testing"
+  },
+  "category85": {
+    "message": "Feature management"
+  },
+  "category97": {
+    "message": "Customer data platforms"
+  },
+  "category86": {
+    "message": "User segmentation"
+  },
+  "category16": {
+    "message": "Website security"
+  },
+  "category69": {
+    "message": "Authentication"
+  },
+  "category67": {
+    "message": "Cookie compliance"
+  },
+  "category70": {
+    "message": "Certificate services"
+  },
+  "category83": {
+    "message": "Browser fingerprinting"
+  },
+  "category56": {
+    "message": "Browser mining"
+  },
+  "category147": {
+    "message": "Fraud prevention and risk management"
+  },
+  "category14": {
+    "message": "Video players"
+  },
+  "category38": {
+    "message": "Media servers"
+  },
+  "category103": {
+    "message": "Live streaming"
+  },
+  "category35": {
+    "message": "Maps"
+  },
+  "category79": {
+    "message": "Geolocation"
+  },
+  "category29": {
+    "message": "Site search"
+  },
+  "category58": {
+    "message": "User onboarding"
+  },
+  "category68": {
+    "message": "Accessibility"
+  },
+  "category89": {
+    "message": "Translation"
+  },
+  "category110": {
+    "message": "Form builders"
+  },
+  "category105": {
+    "message": "Augmented reality"
+  },
+  "category148": {
+    "message": "Social metadata"
+  },
+  "category149": {
+    "message": "Progressive web apps"
+  },
+  "category150": {
+    "message": "Audio services"
+  },
+  "category151": {
+    "message": "Media processing"
+  },
+  "category19": {
+    "message": "Other web services"
+  },
+  "category32": {
+    "message": "Marketing automation"
+  },
+  "category36": {
+    "message": "Advertising"
+  },
+  "category71": {
+    "message": "Affiliate marketing"
+  },
+  "category75": {
+    "message": "Email services"
+  },
+  "category76": {
+    "message": "Personalization"
+  },
+  "category77": {
+    "message": "Retargeting"
+  },
+  "category84": {
+    "message": "Loyalty and rewards"
+  },
+  "category94": {
+    "message": "Referral marketing"
+  },
+  "category98": {
+    "message": "Cart recovery"
+  },
+  "category152": {
+    "message": "Push notifications"
+  },
+  "category153": {
+    "message": "User feedback"
+  },
+  "category52": {
+    "message": "Live chat"
+  },
+  "category53": {
+    "message": "Customer relationship management (CRM)"
+  },
+  "category30": {
+    "message": "Webmail"
+  },
+  "category55": {
+    "message": "Financial management"
+  },
+  "category72": {
+    "message": "Appointment scheduling"
+  },
+  "category73": {
+    "message": "Surveys"
+  },
+  "category90": {
+    "message": "Customer reviews"
+  },
+  "category101": {
+    "message": "Recruitment"
+  },
+  "category154": {
+    "message": "Customer support and ticketing"
+  },
+  "category155": {
+    "message": "Project and team collaboration"
+  },
+  "category156": {
+    "message": "Online office suites"
+  },
+  "category6": {
+    "message": "Ecommerce platforms"
+  },
+  "category41": {
+    "message": "Payment processing"
+  },
+  "category91": {
+    "message": "Buy now, pay later"
+  },
+  "category106": {
+    "message": "Cross-border ecommerce"
+  },
+  "category108": {
+    "message": "Ecommerce frontends"
+  },
+  "category111": {
+    "message": "Fundraising and donations"
+  },
+  "category93": {
+    "message": "Ordering and delivery"
+  },
+  "category99": {
+    "message": "Shipping and logistics"
+  },
+  "category102": {
+    "message": "Returns and exchanges"
+  },
+  "category104": {
+    "message": "Ticketing"
+  },
+  "category107": {
+    "message": "Order fulfillment"
+  },
+  "category158": {
+    "message": "Product feed management"
+  }
+}

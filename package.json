@@ -1,0 +1,22 @@
+{
+  "name": "stackwink",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "description": "Inspect frontend technologies and their evidence on the active tab.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "icons": "node tools/toolbar-icons.mjs",
+    "rules": "node tools/sync-rules.mjs",
+    "site": "node tools/build-site.mjs",
+    "package": "node tools/package.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "fflate": "^0.8.2",
+    "sharp": "^0.34.5"
+  }
+}

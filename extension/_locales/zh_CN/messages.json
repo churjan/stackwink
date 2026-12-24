@@ -1,0 +1,635 @@
+{
+  "uiLanguage": {
+    "message": "zh-CN"
+  },
+  "extensionName": {
+    "message": "StackWink - 网站技术栈识别"
+  },
+  "extensionDescription": {
+    "message": "按网站使用的技术分类显示识别结果，支持自动计数、版本查看和本地导出。"
+  },
+  "toolbarTitle": {
+    "message": "StackWink · 查看技术栈"
+  },
+  "toggleSite": {
+    "message": "在此网站识别技术"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "exportCsv": {
+    "message": "导出为 CSV 文件"
+  },
+  "results": {
+    "message": "网站技术栈"
+  },
+  "connecting": {
+    "message": "正在连接…"
+  },
+  "disabledMessage": {
+    "message": "已在此网站关闭检测。使用上方的开关即可启用。"
+  },
+  "openSite": {
+    "message": "在新标签页打开 $host$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "confidence": {
+    "message": "置信度 $value$%",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanError": {
+    "message": "暂时无法分析"
+  },
+  "scanning": {
+    "message": "正在分析页面"
+  },
+  "scanProgress": {
+    "message": "结果会随分析进度更新。"
+  },
+  "emptyResults": {
+    "message": "暂未识别到网站技术"
+  },
+  "disableSite": {
+    "message": "关闭此网站的技术识别"
+  },
+  "enableSite": {
+    "message": "开启此网站的技术识别"
+  },
+  "siteEnabled": {
+    "message": "已在此网站开启"
+  },
+  "siteDisabled": {
+    "message": "已在此网站关闭"
+  },
+  "noResponse": {
+    "message": "未收到识别结果。"
+  },
+  "scanDone": {
+    "message": "分析完成"
+  },
+  "saveSiteError": {
+    "message": "未能保存网站设置，请重试。"
+  },
+  "openSettingsError": {
+    "message": "暂时无法打开设置，请重试。"
+  },
+  "exportError": {
+    "message": "CSV 导出失败，请重试"
+  },
+  "actionFailed": {
+    "message": "操作失败，请重试。"
+  },
+  "siteChanged": {
+    "message": "当前网站已切换，请重试。"
+  },
+  "invalidSetting": {
+    "message": "无效的设置。"
+  },
+  "unsupportedPage": {
+    "message": "请打开普通网页后重试。"
+  },
+  "readError": {
+    "message": "暂时无法读取此页，请刷新网页后重试。"
+  },
+  "settingsTitle": {
+    "message": "StackWink 设置"
+  },
+  "badgeLabel": {
+    "message": "显示技术数量"
+  },
+  "badgeHelp": {
+    "message": "在工具栏图标上显示识别到的技术数量。"
+  },
+  "cachedLabel": {
+    "message": "同时显示本站其他页面的技术"
+  },
+  "cachedHelp": {
+    "message": "关闭后，只显示当前页识别到的技术。"
+  },
+  "disabledSites": {
+    "message": "已停用的网站"
+  },
+  "clearCache": {
+    "message": "清除识别缓存"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "confirmClear": {
+    "message": "确认清除"
+  },
+  "restore": {
+    "message": "恢复"
+  },
+  "restoreSite": {
+    "message": "恢复对 $host$ 的识别",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteRestored": {
+    "message": "已恢复网站识别"
+  },
+  "saved": {
+    "message": "设置已保存"
+  },
+  "cleared": {
+    "message": "已清除识别缓存"
+  },
+  "loadSettingsError": {
+    "message": "无法读取设置，请重新打开。"
+  },
+  "csvSite": {
+    "message": "网站"
+  },
+  "csvCategory": {
+    "message": "分类"
+  },
+  "csvTech": {
+    "message": "技术"
+  },
+  "csvVersion": {
+    "message": "版本"
+  },
+  "csvConfidence": {
+    "message": "置信度"
+  },
+  "csvUrl": {
+    "message": "技术官网"
+  },
+  "csvEvidence": {
+    "message": "识别依据"
+  },
+  "csvDate": {
+    "message": "识别日期"
+  },
+  "category12": {
+    "message": "前端框架"
+  },
+  "category112": {
+    "message": "全栈框架"
+  },
+  "category113": {
+    "message": "路由与导航"
+  },
+  "category114": {
+    "message": "状态管理"
+  },
+  "category115": {
+    "message": "数据请求与同步"
+  },
+  "category66": {
+    "message": "UI 组件库"
+  },
+  "category116": {
+    "message": "CSS 框架"
+  },
+  "category117": {
+    "message": "样式工具"
+  },
+  "category17": {
+    "message": "字体服务"
+  },
+  "category118": {
+    "message": "图标库"
+  },
+  "category119": {
+    "message": "构建工具"
+  },
+  "category120": {
+    "message": "编译工具"
+  },
+  "category121": {
+    "message": "模板引擎"
+  },
+  "category122": {
+    "message": "模块加载与微前端"
+  },
+  "category59": {
+    "message": "JavaScript 库"
+  },
+  "category123": {
+    "message": "动画与滚动"
+  },
+  "category25": {
+    "message": "数据可视化"
+  },
+  "category124": {
+    "message": "图形与三维渲染"
+  },
+  "category125": {
+    "message": "游戏引擎"
+  },
+  "category26": {
+    "message": "移动端框架"
+  },
+  "category126": {
+    "message": "轮播与图片浏览"
+  },
+  "category24": {
+    "message": "富文本编辑器"
+  },
+  "category127": {
+    "message": "表格与数据网格"
+  },
+  "category128": {
+    "message": "日期与时间"
+  },
+  "category18": {
+    "message": "Web 应用框架"
+  },
+  "category27": {
+    "message": "编程语言"
+  },
+  "category129": {
+    "message": "运行环境"
+  },
+  "category130": {
+    "message": "接口与数据服务"
+  },
+  "category131": {
+    "message": "后端即服务"
+  },
+  "category132": {
+    "message": "实时通信"
+  },
+  "category47": {
+    "message": "开发工具"
+  },
+  "category133": {
+    "message": "代码托管与版本控制"
+  },
+  "category44": {
+    "message": "持续集成"
+  },
+  "category134": {
+    "message": "测试与代码质量"
+  },
+  "category135": {
+    "message": "开发与调试环境"
+  },
+  "category20": {
+    "message": "内容编辑器"
+  },
+  "category136": {
+    "message": "文档与代码渲染"
+  },
+  "category137": {
+    "message": "低代码应用开发"
+  },
+  "category138": {
+    "message": "文件处理与上传"
+  },
+  "category139": {
+    "message": "数据格式与查询语言"
+  },
+  "category140": {
+    "message": "无服务器计算"
+  },
+  "category1": {
+    "message": "内容管理系统（CMS）"
+  },
+  "category11": {
+    "message": "博客"
+  },
+  "category51": {
+    "message": "网页构建器"
+  },
+  "category159": {
+    "message": "AI 建站"
+  },
+  "category57": {
+    "message": "静态站点生成器"
+  },
+  "category4": {
+    "message": "文档工具"
+  },
+  "category8": {
+    "message": "维基"
+  },
+  "category2": {
+    "message": "论坛与社区"
+  },
+  "category15": {
+    "message": "评论系统"
+  },
+  "category7": {
+    "message": "图库与相册"
+  },
+  "category21": {
+    "message": "学习管理系统（LMS）"
+  },
+  "category49": {
+    "message": "信息订阅"
+  },
+  "category50": {
+    "message": "文档管理系统（DMS）"
+  },
+  "category80": {
+    "message": "WordPress 主题"
+  },
+  "category81": {
+    "message": "Shopify 主题"
+  },
+  "category87": {
+    "message": "WordPress 插件"
+  },
+  "category100": {
+    "message": "Shopify 应用"
+  },
+  "category95": {
+    "message": "数字资产管理"
+  },
+  "category96": {
+    "message": "内容策展"
+  },
+  "category5": {
+    "message": "网页微件"
+  },
+  "category141": {
+    "message": "内容出版"
+  },
+  "category22": {
+    "message": "Web 服务器"
+  },
+  "category64": {
+    "message": "反向代理"
+  },
+  "category65": {
+    "message": "负载均衡"
+  },
+  "category31": {
+    "message": "内容分发网络（CDN）"
+  },
+  "category23": {
+    "message": "缓存"
+  },
+  "category33": {
+    "message": "服务器扩展"
+  },
+  "category34": {
+    "message": "数据库"
+  },
+  "category3": {
+    "message": "数据库管理工具"
+  },
+  "category28": {
+    "message": "操作系统"
+  },
+  "category9": {
+    "message": "主机面板"
+  },
+  "category62": {
+    "message": "应用托管平台"
+  },
+  "category63": {
+    "message": "云基础设施"
+  },
+  "category88": {
+    "message": "网站托管"
+  },
+  "category60": {
+    "message": "容器"
+  },
+  "category48": {
+    "message": "网络存储"
+  },
+  "category37": {
+    "message": "网络监控"
+  },
+  "category45": {
+    "message": "系统与资产管理"
+  },
+  "category46": {
+    "message": "远程访问"
+  },
+  "category109": {
+    "message": "域名停放"
+  },
+  "category142": {
+    "message": "网络协议"
+  },
+  "category143": {
+    "message": "对象存储"
+  },
+  "category144": {
+    "message": "云服务平台"
+  },
+  "category10": {
+    "message": "访问分析"
+  },
+  "category78": {
+    "message": "性能监控"
+  },
+  "category92": {
+    "message": "性能优化"
+  },
+  "category145": {
+    "message": "错误监控"
+  },
+  "category146": {
+    "message": "可用性与状态监控"
+  },
+  "category13": {
+    "message": "问题跟踪"
+  },
+  "category42": {
+    "message": "标签管理器"
+  },
+  "category54": {
+    "message": "搜索引擎优化（SEO）"
+  },
+  "category74": {
+    "message": "A/B 测试"
+  },
+  "category85": {
+    "message": "功能管理"
+  },
+  "category97": {
+    "message": "客户数据平台"
+  },
+  "category86": {
+    "message": "用户分群"
+  },
+  "category16": {
+    "message": "网站安全"
+  },
+  "category69": {
+    "message": "身份验证"
+  },
+  "category67": {
+    "message": "Cookie 合规"
+  },
+  "category70": {
+    "message": "证书服务"
+  },
+  "category83": {
+    "message": "浏览器指纹识别"
+  },
+  "category56": {
+    "message": "浏览器挖矿"
+  },
+  "category147": {
+    "message": "反欺诈与风险控制"
+  },
+  "category14": {
+    "message": "视频播放器"
+  },
+  "category38": {
+    "message": "媒体服务器"
+  },
+  "category103": {
+    "message": "直播"
+  },
+  "category35": {
+    "message": "地图"
+  },
+  "category79": {
+    "message": "地理定位"
+  },
+  "category29": {
+    "message": "站内搜索"
+  },
+  "category58": {
+    "message": "用户引导"
+  },
+  "category68": {
+    "message": "无障碍辅助"
+  },
+  "category89": {
+    "message": "翻译"
+  },
+  "category110": {
+    "message": "表单构建器"
+  },
+  "category105": {
+    "message": "增强现实"
+  },
+  "category148": {
+    "message": "社交元数据"
+  },
+  "category149": {
+    "message": "渐进式 Web 应用"
+  },
+  "category150": {
+    "message": "音频服务"
+  },
+  "category151": {
+    "message": "多媒体处理"
+  },
+  "category19": {
+    "message": "其他网站服务"
+  },
+  "category32": {
+    "message": "营销自动化"
+  },
+  "category36": {
+    "message": "广告"
+  },
+  "category71": {
+    "message": "联盟营销"
+  },
+  "category75": {
+    "message": "邮件服务"
+  },
+  "category76": {
+    "message": "个性化推荐"
+  },
+  "category77": {
+    "message": "再营销"
+  },
+  "category84": {
+    "message": "忠诚度与奖励"
+  },
+  "category94": {
+    "message": "推荐营销"
+  },
+  "category98": {
+    "message": "购物车挽回"
+  },
+  "category152": {
+    "message": "推送通知"
+  },
+  "category153": {
+    "message": "用户反馈"
+  },
+  "category52": {
+    "message": "在线聊天"
+  },
+  "category53": {
+    "message": "客户关系管理（CRM）"
+  },
+  "category30": {
+    "message": "网页邮箱"
+  },
+  "category55": {
+    "message": "财务管理"
+  },
+  "category72": {
+    "message": "预约安排"
+  },
+  "category73": {
+    "message": "调查问卷"
+  },
+  "category90": {
+    "message": "用户评价"
+  },
+  "category101": {
+    "message": "招聘管理"
+  },
+  "category154": {
+    "message": "客服与工单"
+  },
+  "category155": {
+    "message": "项目与团队协作"
+  },
+  "category156": {
+    "message": "在线办公"
+  },
+  "category6": {
+    "message": "电商平台"
+  },
+  "category41": {
+    "message": "支付处理"
+  },
+  "category91": {
+    "message": "先买后付"
+  },
+  "category106": {
+    "message": "跨境电商"
+  },
+  "category108": {
+    "message": "电商前端"
+  },
+  "category111": {
+    "message": "募款与捐赠"
+  },
+  "category93": {
+    "message": "预订与配送"
+  },
+  "category99": {
+    "message": "物流运输"
+  },
+  "category102": {
+    "message": "退换货"
+  },
+  "category104": {
+    "message": "票务预订"
+  },
+  "category107": {
+    "message": "订单履约"
+  },
+  "category158": {
+    "message": "商品渠道管理"
+  }
+}

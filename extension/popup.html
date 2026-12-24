@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>StackWink</title>
+  <link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body data-state="loading">
+  <header>
+    <div class="identity">
+      <span class="wordmark" aria-hidden="true"></span>
+      <h1>StackWink</h1>
+    </div>
+    <button id="site-toggle" role="switch" data-label="toggleSite" aria-checked="true" hidden>
+      <span id="site-label"></span>
+      <span class="track" aria-hidden="true"></span>
+    </button>
+    <button id="settings" data-label="settings" data-title="settings"></button>
+    <button id="export" data-title="exportCsv" data-label="exportCsv" disabled>
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+      </svg>
+    </button>
+  </header>
+  <main id="results" tabindex="-1" data-label="results"></main>
+  <span id="scan-status" class="sr-only" role="status" data-i18n="connecting"></span>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

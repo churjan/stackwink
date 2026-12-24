@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="settingsTitle"></title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="options.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body>
+  <section>
+    <label>
+      <span><b id="badge-label" data-i18n="badgeLabel"></b><small id="badge-help" data-i18n="badgeHelp"></small></span>
+      <input type="checkbox" role="switch" id="badge" aria-labelledby="badge-label" aria-describedby="badge-help" disabled>
+      <span class="track" aria-hidden="true"></span>
+    </label>
+    <label>
+      <span><b id="cached-label" data-i18n="cachedLabel"></b><small id="cached-help" data-i18n="cachedHelp"></small></span>
+      <input type="checkbox" role="switch" id="showCached" aria-labelledby="cached-label" aria-describedby="cached-help" disabled>
+      <span class="track" aria-hidden="true"></span>
+    </label>
+  </section>
+  <section>
+    <span id="status" role="status"></span>
+    <details id="sites" hidden>
+      <summary><span data-i18n="disabledSites"></span><span id="count"></span></summary>
+      <ul id="domains"></ul>
+    </details>
+    <div class="cache-actions">
+      <button id="clear" data-i18n="clearCache"></button>
+      <div id="confirm" hidden>
+        <button id="cancel" data-i18n="cancel"></button>
+        <button id="accept" data-i18n="confirmClear"></button>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,39 @@
+body { width: 408px; max-width: 100%; margin: auto; padding: 12px 20px 14px }
+section + section { position: relative; border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px }
+label, summary, li { display: flex; gap: 16px; align-items: center; justify-content: space-between }
+label { padding-block: 10px; cursor: pointer; position: relative }
+b, summary { font-weight: 550 }
+small { display: block; font-size: 13px; color: var(--quiet); margin-top: 3px }
+input { position: absolute; width: 32px; height: 24px; right: 0; margin: 0; opacity: 0; cursor: pointer }
+.track { flex: none; pointer-events: none }
+input:focus-visible + .track { outline: 2px solid var(--focus); outline-offset: 3px }
+input:disabled + .track { opacity: .55 }
+[aria-busy] { cursor: progress }
+summary { padding-block: 10px; list-style: none; user-select: none; gap: 10px }
+#count { margin-left: auto; color: var(--quiet); font-size: 13px }
+summary::after {
+  content: ""; width: 6px; height: 6px; margin-right: 4px;
+  border: solid var(--quiet); border-width: 0 1.5px 1.5px 0; transform: rotate(-45deg)
+}
+details[open] summary::after { transform: rotate(45deg) }
+ul { list-style: none; margin: 0; padding: 0; max-height: 156px; overflow-y: auto; scrollbar-width: thin }
+li { padding-block: 4px; font-size: 13px; overflow-wrap: anywhere; color: var(--secondary) }
+button { height: 30px; font-size: 13px; padding-inline: 12px; color: var(--ink); border: 1px solid var(--ds-gray-500) }
+.cache-actions { display: flex; padding-block: 10px 4px }
+.cache-actions button { height: 34px }
+#confirm { display: flex; flex-wrap: wrap; gap: 6px }
+#accept { background: var(--ink); color: var(--bg); border-color: transparent }
+#accept:enabled:hover { opacity: .85 }
+#status {
+  position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%);
+  width: max-content; max-width: 100%; color: var(--quiet); font-size: 12px;
+  background: var(--bg); pointer-events: none
+}
+#status:not(:empty) { padding-inline: 8px }
+#status[data-error] { color: light-dark(#b21b1b,#ff9393) }
+@media (max-width: 370px) {
+  body { padding-inline: 12px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  summary::after { transition: transform var(--settle) var(--ease) }
+}

@@ -1,0 +1,220 @@
+/* Let Chrome size a short popup to its content and scroll at its own height limit. */
+html {
+  width: 500px;
+  --header-height: 54px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ds-gray-500) transparent;
+  scroll-padding-top: var(--header-height);
+}
+:is(#settings, #export) {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  margin-left: 6px;
+  padding: 0;
+  border: 1px solid transparent;
+}
+:is(#settings, #export):focus-visible { outline-offset: 2px }
+:is(#settings, #export) .ico { width: 17px; height: 17px }
+
+header {
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  height: var(--header-height);
+  gap: 2px;
+  z-index: 2;
+  border-bottom: 1px solid var(--line);
+  padding-inline: var(--gutter);
+  background: var(--bg);
+}
+.identity { display: flex; align-items: center; min-width: 0; flex: 1; margin-right: 4px }
+.wordmark {
+  height: 26px;
+  width: 26px;
+  background: center/contain no-repeat url("icons/mark.svg");
+  flex: none;
+}
+h1 { font-size: 18px; line-height: 24px; font-weight: 650; letter-spacing: -.8px; margin-left: 8px }
+#site-toggle { gap: 8px; padding-inline: 8px; font-size: 13px; font-weight: 400; color: var(--secondary) }
+@media (max-width: 420px) {
+  #site-toggle { gap: 6px; padding-inline: 4px }
+}
+
+main:focus { outline: none }
+.technology {
+  color: inherit;
+  text-decoration: none;
+  border-radius: 6px;
+  min-width: 0;
+  min-height: var(--row-height);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-inline: var(--inset);
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto var(--row-height);
+}
+.technology:hover { background-color: var(--hover) }
+.technology:active { background-color: var(--ds-gray-200) }
+.technology:focus-visible b { text-decoration: underline; text-underline-offset: 3px }
+.productmark {
+  width: 18px;
+  height: 18px;
+  align-self: flex-start;
+  margin-top: calc((var(--row-height) - 18px) / 2);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--secondary);
+}
+.productmark > .sprite { display: block; width: 100%; height: 100%; object-fit: contain; background-repeat: no-repeat }
+@media (prefers-color-scheme: dark) {
+  .productmark > .sprite { background-color: #fafafa; border-radius: 4px; padding: 1px }
+}
+.productname { min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 6px; padding-block: 5px }
+.productname b, .version { max-width: 100%; overflow-wrap: anywhere }
+.productname b { font-weight: 450; line-height: 22px; letter-spacing: -.1px }
+.version { font: 400 12px/18px var(--mono); color: var(--quiet) }
+.confidence {
+  flex: none;
+  margin-inline-start: auto;
+  padding-inline: 6px;
+  border: 1px solid var(--confidence-border);
+  border-radius: 4px;
+  color: var(--confidence-ink);
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 17px;
+}
+.groups {
+  --inset: 4px;
+  --row-height: 32px;
+  padding: 16px calc(var(--gutter) - var(--inset)) 0;
+}
+.group { padding-bottom: 1rem }
+@media (width > 480px) {
+  .groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+    align-items: start;
+  }
+  .group {
+    grid-area: 1 / 1;
+    margin-top: var(--group-top, 0px);
+  }
+  .group:nth-child(even) { grid-column: 2 }
+}
+.group h2 {
+  margin: 0 0 4px;
+  padding-inline: var(--inset);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 680;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 162px; text-align: center; padding: 20px }
+.empty svg { width: 26px; height: 26px; color: var(--quiet); margin-bottom: 5px }
+.empty h2 { font-size: 15px; font-weight: 600 }
+.empty p { max-width: 305px; color: var(--secondary); line-height: 1.65 }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+#toast {
+  pointer-events: none;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  box-shadow: var(--elevation);
+  z-index: 5;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  text-align: center;
+}
+[data-state=loading] .empty svg { animation: spin 1.2s linear infinite }
+@keyframes spin { to { transform: rotate(360deg) } }
+/* The default toolbar size stays fixed during Chrome's initial auto-sizing pass.
+   For smaller windows, keep the text and controls within the available width. */
+@media (min-width: 240px) and (max-width: 499px) {
+  html { width: 100% }
+  :root { --gutter: 12px }
+  .technology { gap: 5px }
+  .productname { row-gap: 1px }
+  .version { line-height: 15px }
+  .groups { padding-top: 12px }
+}
+@media (min-width: 240px) and (max-width: 449px) {
+  html { --header-height: 46px }
+  h1 { font-size: 16px; line-height: 20px }
+}
+@media (min-width: 240px) and (max-width: 365px) {
+  :root { --gutter: 8px }
+  header { gap: 0 }
+  #settings { margin-left: 2px }
+  h1 { margin-left: 5px }
+  .productmark { width: 16px; height: 16px; margin-top: 8px }
+  .groups { --inset: 2px }
+}
+@media (max-width: 359px) {
+  .identity h1 { display: none }
+}
+@media (max-width: 269px) {
+  :root { --gutter: 5px }
+  .wordmark { width: 20px; height: 20px }
+  #site-toggle { font-size: 12px; gap: 4px; padding-inline: 2px }
+  #export { margin-left: 4px }
+}
+@media (min-height: 120px) and (max-height: 171px) {
+  html { --header-height: 40px }
+}
+@media (min-width: 600px) {
+  html { width: min(100%, 760px); margin-inline: auto }
+  :root { --gutter: 20px }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .technology { transition: background-color var(--quick) var(--ease) }
+  main { animation: list-in var(--quick) var(--ease) }
+  #toast {
+    --offset: 5px;
+    opacity: 0;
+    translate: 0 var(--offset);
+    scale: .98;
+    transition: opacity var(--quick) var(--out), translate var(--quick) var(--out),
+      scale var(--quick) var(--out), display var(--quick) allow-discrete, overlay var(--quick) allow-discrete;
+  }
+  #toast:not([hidden]) {
+    opacity: 1;
+    translate: 0;
+    scale: 1;
+    transition-duration: var(--settle);
+    transition-timing-function: var(--ease);
+  }
+  @starting-style {
+    #toast:not([hidden]) {
+      opacity: 0;
+      translate: 0 var(--offset);
+      scale: .98;
+    }
+  }
+  @keyframes list-in { from { opacity: .62 } }
+}
+@media (forced-colors: active) {
+  :is(#settings, #export) { border-color: ButtonText }
+  .confidence { border-color: CanvasText }
+}

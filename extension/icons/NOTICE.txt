@@ -1,0 +1,7 @@
+StackWink — artwork and data notices
+
+The toolbar icon and popup mark are generated from icons/mark.svg (StackWink).
+Technology rules, categories, and product icon assets are synced from the
+open-source HTTPArchive/wappalyzer repository under GNU GPL v3 (see LICENSE).
+Product names, trademarks, and brand logos belong to their respective owners
+and are displayed solely to identify detected web technologies.

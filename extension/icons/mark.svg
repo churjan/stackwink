@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"
+     role="img" aria-label="StackWink" shape-rendering="crispEdges">
+  <title>StackWink · 像素怪</title>
+  <path fill="#048866" d="M4 44H60V52H52V60H40V52H24V60H12V52H4Z"/>
+  <path fill="#0dd991" d="M4 32H60V48H52V56H40V48H24V56H12V48H4Z"/>
+  <!-- Nudge half-pixel ties inward so both sides snap equally at 16 and 48 px. -->
+  <path fill="#9bf745" d="M12 16H20V8H12V2.125H22.125V8H28V16H36V8H41.875V2.125H52V8H44V16H52V24H60V36H4V24H12Z"/>
+  <rect fill="#212050" x="12" y="24" width="40" height="16"/>
+  <path fill="#edffca" d="M18.125 28h8v8h-8Z M37.875 28h8v8h-8Z"/>
+</svg>

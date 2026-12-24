@@ -1,0 +1,144 @@
+/* Shared extension components using the Geist palette and type scale. */
+@font-face {
+  font-family: "Geist Sans";
+  src: url("fonts/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Mono";
+  src: url("fonts/GeistMono-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --ds-background-100: #fff;
+  --ds-gray-100: #f2f2f2;
+  --ds-gray-200: #ebebeb;
+  --ds-gray-400: #ebebeb;
+  --ds-gray-500: #c9c9c9;
+  --ds-gray-900: #4d4d4d;
+  --ds-gray-1000: #171717;
+  --quiet: #666;
+  --confidence-border: #e1dee6;
+  --confidence-ink: #67636d;
+  --focus: #0070f3;
+  --elevation: 0 1px 2px #0000000a, 0 4px 8px #0000000a, 0 12px 24px #0000000d;
+  --bg: var(--ds-background-100);
+  --ink: var(--ds-gray-1000);
+  --secondary: var(--ds-gray-900);
+  --line: var(--ds-gray-400);
+  --hover: var(--ds-gray-100);
+  --sans: "Geist Sans", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: "Geist Mono", "SFMono-Regular", Consolas, "Microsoft YaHei", monospace;
+  --gutter: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ds-background-100: #0a0a0a;
+    --ds-gray-100: #1a1a1a;
+    --ds-gray-200: #1f1f1f;
+    --ds-gray-400: #2e2e2e;
+    --ds-gray-500: #454545;
+    --ds-gray-900: #b5b5b5;
+    --ds-gray-1000: #ededed;
+    --quiet: #a1a1a1;
+    --confidence-border: #48464e;
+    --confidence-ink: #bcb9c3;
+    --focus: #52a8ff;
+    --elevation: 0 8px 30px #0009;
+  }
+}
+
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  width: 100%;
+  min-height: 160px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 14px/1.5 var(--sans);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, p { margin: 0 }
+button { font: inherit; color: inherit }
+button, summary { cursor: pointer }
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  font-weight: 500;
+  white-space: nowrap;
+}
+button:disabled { cursor: default; opacity: .46 }
+button:enabled:hover { background: var(--hover); color: var(--ink) }
+button:enabled:active { background: var(--ds-gray-200) }
+:is(button,summary,.technology):focus-visible { outline: 2px solid var(--focus); outline-offset: -2px }
+svg { display: block; flex: none }
+.ico {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.track {
+  display: flex;
+  align-items: center;
+  width: 32px;
+  height: 18px;
+  padding: 2px;
+  border-radius: 12px;
+  background: #949494;
+}
+.track::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 2px #0002;
+}
+:is([aria-checked=true] .track, input:checked + .track) { background: #16a34a }
+:is([aria-checked=true] .track, input:checked + .track)::before { transform: translateX(14px) }
+@media (prefers-color-scheme: dark) {
+  .track { background: #676767 }
+}
+/* Press and disclosure share a quick response and a soft stop. */
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --quick: 100ms;
+    --settle: 175ms;
+    --ease: cubic-bezier(.2,.8,.22,1);
+    --out: cubic-bezier(.4,0,.8,.35);
+  }
+  button, summary {
+    transition: background-color var(--quick), border-color var(--quick),
+      color var(--quick), transform var(--settle) var(--ease), opacity var(--quick);
+  }
+  .track { transition: background-color var(--settle) var(--ease) }
+  .track::before { transition: transform var(--settle) var(--ease), background-color var(--quick) }
+  button:enabled:active { transform: scale(.96); transition-duration: 65ms }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important }
+}
+
+@media (forced-colors: active) {
+  .track { forced-color-adjust: none; background: GrayText }
+  .track::before { background: Canvas }
+  :is([aria-checked=true] .track, input:checked + .track) { background: Highlight }
+  :is([aria-checked=true] .track, input:checked + .track)::before { background: HighlightText }
+}

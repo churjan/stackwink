@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>StackWink · 隐私政策</title>
+  <meta name="description" content="StackWink 浏览器扩展隐私政策。">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="privacy.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./">
+        <img src="assets/mark.svg" alt="StackWink">
+        <span>StackWink</span>
+        <span class="brand-sub" data-i18n="brandSub">隐私政策</span>
+      </a>
+      <div class="topbar-actions">
+        <a class="nav-link" href="./" data-i18n="backLink">返回目录</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-lang="zh_CN" aria-pressed="true">简中</button>
+          <button class="lang-btn" type="button" data-lang="zh_TW" aria-pressed="false">繁中</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <article data-lang-section="zh_CN" lang="zh-CN">
+      <h1>StackWink 隐私政策</h1>
+      <p class="updated">生效日期：2026-12-25</p>
+      <p>StackWink 是一款开源浏览器扩展（GPL-3.0），用于在<strong>用户本地浏览器内</strong>识别当前网站所使用的技术栈（如前端框架、UI 库、服务器、分析工具等）。</p>
+
+      <h2>1. 数据处理原则</h2>
+      <ul>
+        <li><strong>仅限本地处理</strong>：所有网页分析、规则匹配、缓存与 CSV 导出均在你的设备本地完成。</li>
+        <li><strong>零数据上传</strong>：StackWink 不会将浏览历史、网页内容、请求头、Cookie、识别结果或任何个人信息发送到任何远程服务器或第三方。</li>
+        <li><strong>无追踪与无广告</strong>：扩展不包含任何分析统计 SDK、遥测上报、账户系统或广告代码。</li>
+        <li><strong>不出售或共享数据</strong>：我们不收集、不出售、也不向任何第三方共享用户数据。</li>
+      </ul>
+
+      <h2>2. 权限说明</h2>
+      <ul>
+        <li><code>host_permissions</code>（<code>http://*/*</code>、<code>https://*/*</code>）：用于在你访问普通网页时自动检测页面技术特征（HTML、Meta、样式、脚本、<code>window</code> 属性等）。扩展不会在浏览器内部页面或 Chrome 网上应用店运行。</li>
+        <li><code>webRequest</code>：仅读取主框架响应头（如 <code>Server</code>、<code>X-Powered-By</code>）及 XHR 请求目标主机名用于本地匹配技术特征，不拦截或修改网络请求，不记录响应头原文。</li>
+        <li><code>cookies</code>：仅在内存中检查当前网站的 Cookie 名称/特征以匹配对应的技术规则；匹配完成后立即丢弃，<strong>绝不保存、展示或导出 Cookie 原值</strong>。</li>
+        <li><code>storage</code>：<code>chrome.storage.local</code> 仅保存用户设置（角标、同站合并、停用列表）；<code>chrome.storage.session</code> 仅在当前会话内临时缓存识别结果（技术名、信号类型、置信度、版本与无查询参数路径），关闭浏览器后自动清除，也可在设置页随时手动清除。</li>
+      </ul>
+
+      <h2>3. 用户控制</h2>
+      <ul>
+        <li>可在弹窗顶部随时关闭/开启当前网站的技术识别。</li>
+        <li>可在设置页控制工具栏角标、关闭同站结果合并、恢复已停用站点，或一键清除所有识别缓存。</li>
+        <li>CSV 导出仅在用户主动点击导出按钮时于本地生成并下载，不包含匹配原文、Cookie 或响应头值。</li>
+      </ul>
+
+      <h2>4. 开源与联系</h2>
+      <p>本扩展代码与捆绑规则数据遵循 <strong>GPL-3.0</strong> 协议开源。如有隐私相关疑问，请在项目源代码仓库提交 Issue。</p>
+    </article>
+
+    <article data-lang-section="zh_TW" lang="zh-TW" hidden>
+      <h1>StackWink 隱私政策</h1>
+      <p class="updated">生效日期：2026-12-25</p>
+      <p>StackWink 是一款開源瀏覽器擴充功能（GPL-3.0），用於在<strong>使用者本地瀏覽器內</strong>偵測目前網站所使用的技術堆疊（如前端框架、UI 函式庫、伺服器、分析工具等）。</p>
+
+      <h2>1. 資料處理原則</h2>
+      <ul>
+        <li><strong>僅限本地處理</strong>：所有網頁分析、規則比對、快取與 CSV 匯出均在你的裝置本地完成。</li>
+        <li><strong>零資料上傳</strong>：StackWink 不會將瀏覽紀錄、網頁內容、標頭、Cookie、偵測結果或任何個人資訊傳送到任何遠端伺服器或第三方。</li>
+        <li><strong>無追蹤與無廣告</strong>：擴充功能不包含任何分析統計 SDK、遙測上報、帳戶系統或廣告程式碼。</li>
+        <li><strong>不出售或共享資料</strong>：我們不收集、不出售，也不向任何第三方共享使用者資料。</li>
+      </ul>
+
+      <h2>2. 權限說明</h2>
+      <ul>
+        <li><code>host_permissions</code>（<code>http://*/*</code>、<code>https://*/*</code>）：用於在你瀏覽一般網頁時自動偵測頁面技術特徵（HTML、Meta、樣式、指令碼、<code>window</code> 屬性等）。擴充功能不會在瀏覽器內部頁面或 Chrome 線上應用程式商店執行。</li>
+        <li><code>webRequest</code>：僅讀取主框架回應標頭（如 <code>Server</code>、<code>X-Powered-By</code>）及 XHR 請求目標主機名稱用於本地比對技術特徵，不攔截或修改網路請求，不記錄回應標頭原文。</li>
+        <li><code>cookies</code>：僅在記憶體中檢查目前網站的 Cookie 名稱／特徵以比對對應的技術規則；比對完成後立即丟棄，<strong>絕不儲存、顯示或匯出 Cookie 原值</strong>。</li>
+        <li><code>storage</code>：<code>chrome.storage.local</code> 僅儲存使用者設定（工具列圖示數量、同站結果合併、已停用網站）；<code>chrome.storage.session</code> 僅在目前瀏覽階段暫存偵測結果（技術名稱、訊號類型、可信度、版本與不含查詢參數的頁面路徑），關閉瀏覽器後自動清除，也可在設定頁隨時手動清除。</li>
+      </ul>
+
+      <h2>3. 使用者控制</h2>
+      <ul>
+        <li>可在彈出視窗頂部隨時停用／啟用目前網站的技術偵測。</li>
+        <li>可在設定頁控制工具列圖示數量、關閉同站結果合併、重新啟用已停用網站，或一鍵清除所有偵測快取。</li>
+        <li>CSV 匯出僅在使用者主動點擊匯出按鈕時於本地產生並下載，不包含比對原文、Cookie 或回應標頭值。</li>
+      </ul>
+
+      <h2>4. 開源與聯繫</h2>
+      <p>本擴充功能程式碼與捆綁規則資料遵循 <strong>GPL-3.0</strong> 授權開源。如有隱私相關疑問，請在專案原始碼儲存庫提交 Issue。</p>
+    </article>
+
+    <article data-lang-section="en" lang="en" hidden>
+      <h1>StackWink Privacy Policy</h1>
+      <p class="updated">Effective date: 2026-12-25</p>
+      <p>StackWink is an open-source browser extension (GPL-3.0) that detects the web technologies used by websites <strong>locally inside your browser</strong>.</p>
+
+      <h2>1. Data Handling</h2>
+      <ul>
+        <li><strong>Local-only processing</strong>: All page analysis, rule matching, caching, and CSV exports happen locally on your device.</li>
+        <li><strong>No remote uploads</strong>: StackWink never sends browsing history, page contents, HTTP headers, cookies, detection results, or any personal data to any remote server or third party.</li>
+        <li><strong>No tracking or ads</strong>: The extension contains no analytics SDKs, telemetry, account integrations, or advertising code.</li>
+        <li><strong>No data sales or sharing</strong>: We do not collect, sell, or transfer user data to third parties.</li>
+      </ul>
+
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><code>host_permissions</code> (<code>http://*/*</code>, <code>https://*/*</code>): Required to inspect regular web pages for technology signatures (HTML, meta tags, styles, scripts, and <code>window</code> properties). The extension does not run on internal browser pages or the Chrome Web Store.</li>
+        <li><code>webRequest</code>: Reads main-frame response headers (e.g., <code>Server</code>, <code>X-Powered-By</code>) and XHR target hostnames locally to match technology rules. It does not block or modify network requests and never stores raw header values.</li>
+        <li><code>cookies</code>: Inspects cookies for the current site in memory solely to match technology rules. Raw cookie names and values are discarded immediately and are <strong>never stored, displayed, or exported</strong>.</li>
+        <li><code>storage</code>: <code>chrome.storage.local</code> stores only your preferences; <code>chrome.storage.session</code> temporarily caches detection results for the current browser session and clears automatically when the browser closes.</li>
+      </ul>
+
+      <h2>3. User Controls</h2>
+      <ul>
+        <li>Pause or resume detection for any site from the toggle at the top of the popup.</li>
+        <li>Manage badge visibility, cross-page merging, disabled sites, and cache clearing in Settings.</li>
+        <li>CSV exports are generated locally only when you click Export, and contain no raw matched values, cookies, or headers.</li>
+      </ul>
+
+      <h2>4. License &amp; Contact</h2>
+      <p>StackWink and its bundled rule data are licensed under <strong>GPL-3.0</strong>. For privacy inquiries, please open an issue in the project repository.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>StackWink · GPL-3.0</span>
+      <a href="./" data-i18n="backLink">返回目录</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+work/
+*.log
+.DS_Store
+Thumbs.db
+extension/data/
+site/assets/
+site/data/
