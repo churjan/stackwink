@@ -66,7 +66,7 @@ test('synced HTTPArchive rules and WebP icon sprites are complete', dataTest, as
   assert.equal(source.license, 'GPL-3.0')
   const techs = JSON.parse(await read('data/technologies.json'))
   const cats = JSON.parse(await read('data/categories.json'))
-  const iconsMeta = JSON.parse(await read('data/icons/manifest.json'))
+  const iconsMeta = JSON.parse(await read('data/icons/index.json'))
   assert.equal(Object.keys(techs).length, source.technologies)
   assert.equal(Object.keys(cats).length, source.categories)
   assert.equal(iconsMeta.count, source.icons)

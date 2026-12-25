@@ -340,7 +340,7 @@ async function main() {
 
   await writeFile(join(outDir, 'categories.json'), JSON.stringify(categories))
   await writeFile(join(outDir, 'technologies.json'), JSON.stringify(technologies))
-  await writeFile(join(iconsDir, 'manifest.json'), JSON.stringify(iconsManifest))
+  await writeFile(join(iconsDir, 'index.json'), JSON.stringify(iconsManifest))
   await writeFile(join(outDir, 'source.json'), JSON.stringify(sourceMeta, null, 2) + '\n')
   await writeFile(join(root, 'LICENSE'), licenseText)
 

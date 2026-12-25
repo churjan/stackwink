@@ -32,7 +32,7 @@ async function main() {
       readFile(join(extDir, 'data/source.json'), 'utf8'),
       readFile(join(extDir, 'data/categories.json'), 'utf8'),
       readFile(join(extDir, 'data/technologies.json'), 'utf8'),
-      readFile(join(extDir, 'data/icons/manifest.json'), 'utf8'),
+      readFile(join(extDir, 'data/icons/index.json'), 'utf8'),
       readFile(join(extDir, '_locales/en/messages.json'), 'utf8'),
       readFile(join(extDir, '_locales/zh_CN/messages.json'), 'utf8'),
       readFile(join(extDir, '_locales/zh_TW/messages.json'), 'utf8'),

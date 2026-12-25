@@ -7,7 +7,7 @@ import { unzipSync, zipSync } from 'fflate'
 const root = fileURLToPath(new URL('../', import.meta.url))
 const source = join(root, 'extension')
 
-const iconsManifest = JSON.parse(await readFile(join(source, 'data/icons/manifest.json'), 'utf8'))
+const iconsManifest = JSON.parse(await readFile(join(source, 'data/icons/index.json'), 'utf8'))
 assert(Number.isInteger(iconsManifest.sheets) && iconsManifest.sheets >= 1, '图标精灵表清单无效，请先运行 npm run rules')
 
 // Pin the runtime file list. Legacy engine files and unrelated local artifacts stay out.
@@ -19,7 +19,7 @@ const required = new Set([
   'fonts/Geist-Variable.woff2', 'fonts/GeistMono-Variable.woff2', 'fonts/OFL.txt',
   'icons/mark.svg', 'icons/NOTICE.txt', ...[16, 32, 48, 128].map(size => 'icons/' + size + '.png'),
   ...['en', 'zh_CN', 'zh_TW'].map(locale => '_locales/' + locale + '/messages.json'),
-  'data/source.json', 'data/categories.json', 'data/technologies.json', 'data/icons/manifest.json',
+  'data/source.json', 'data/categories.json', 'data/technologies.json', 'data/icons/index.json',
   ...Array.from({ length: iconsManifest.sheets }, (_, i) => `data/icons/sheet-${i}.webp`),
 ])
 
@@ -43,6 +43,7 @@ for (const name of names) files[name] = await readFile(join(source, name))
 files['LICENSE'] = await readFile(join(root, 'LICENSE'))
 names.push('LICENSE')
 names.sort()
+assert.deepEqual(names.filter(name => /(^|\/)manifest\.json$/i.test(name)), ['manifest.json'], 'ZIP 中只能有一个根目录 manifest.json')
 
 const manifest = JSON.parse(files['manifest.json'])
 const pkg = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'))

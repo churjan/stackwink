@@ -33,7 +33,7 @@ const icon = name => svg(glyphs[name], 'ico')
 let iconManifestPromise = null
 function loadIconManifest() {
   if (!iconManifestPromise) {
-    iconManifestPromise = fetch('data/icons/manifest.json')
+    iconManifestPromise = fetch('data/icons/index.json')
       .then(r => (r.ok ? r.json() : null))
       .catch(() => null)
   }
